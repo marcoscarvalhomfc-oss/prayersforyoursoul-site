@@ -1,5 +1,13 @@
 # PFYS — Traffic log (Netlify, janela de 24h)
 
+## 2026-11-29
+- Total: 126 requests nas últimas 24h (vs 101 ontem).
+- Por categoria: browser 48, other 32, page-preview 23, ai-agent 15, crawler 7, tooling 1.
+- Status: 200 = 64, 301 = 42, 404 = 18, 206 = 2. Sem 5xx; 404s são scanners (/wp-admin/install.php 16 https + 16 http).
+- Top URLs: https:// / (23), /wp-admin/install.php (16+16), /robots.txt (10), http:// / (8), www / (7+7), /logo.png (5).
+- Top referrers: vazio (86), o próprio site (10), link com fbclid vindo do Facebook (8), facebook.com (2), variantes http/www. Primeiros referrals do Facebook (23 page-preview sugere link compartilhado lá).
+- Health-check ao vivo e links externos NÃO executados: curl falhou (000, proxy 403) — rede da sessão bloqueia os hosts. Local: todos os assets relativos do index.html existem no repo. Nada quebrado detectado.
+
 ## 2026-11-28
 - Total: 101 requests nas últimas 24h (vs 182 ontem).
 - Por categoria: browser 40, other 37, crawler 11, tooling 9, ai-agent 3, page-preview 1.
