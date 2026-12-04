@@ -1,5 +1,13 @@
 # PFYS — Traffic log (Netlify, janela de 24h)
 
+## 2026-12-04
+- Total: 161 requests nas últimas 24h (vs 122 ontem).
+- Por categoria: browser 57, other 38, crawler 28, tooling 18, page-preview 14, ai-agent 6.
+- Status: 200 = 61, 404 = 51, 301 = 45, 206 = 2, 304 = 1, 308 = 1. Sem 5xx; 404s são scanners (/wp-admin/install.php 14 https + 14 http, /xmlrpc.php 6, /llms.txt 3, /ads.txt 1).
+- Top URLs: https:// / (39), /wp-admin/install.php (14+14), /robots.txt (13), http:// / (12), /xmlrpc.php (6), www / (5+5), /logo.png (5), /llms.txt (3).
+- Top referrers: vazio (117), o próprio site (15 + variantes http/www), dataslug.com (3), pricedrone.com (1); sem referral relevante.
+- Health-check ao vivo e links externos não verificados (curl/WebFetch: prayersforyoursoul.com não resolve na rede da sessão); assets locais referenciados (logo.png, ep-*.webp) existem no repo. Sem links mortos conhecidos.
+
 ## 2026-12-03
 - Total: 122 requests nas últimas 24h (vs 183 ontem).
 - Por categoria: browser 54, other 38, ai-agent 14, crawler 10, page-preview 5, tooling 1.
