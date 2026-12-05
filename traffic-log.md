@@ -1,5 +1,13 @@
 # PFYS — Traffic log (Netlify, janela de 24h)
 
+## 2026-12-05
+- Total: 126 requests nas últimas 24h (vs 161 ontem).
+- Por categoria: browser 57, other 39, ai-agent 12, tooling 7, crawler 6, page-preview 5.
+- Status: 200 = 47, 301 = 43, 404 = 22, 304 = 11, 206 = 3. Sem 5xx; 404s são scanners (/wp-admin/install.php 15 https, /xmlrpc.php 5).
+- Top URLs: https:// / (25), /wp-admin/install.php (15 https + 15 http), /robots.txt (9), http:// / (9), www / (9+6), /xmlrpc.php (5), /logo.png (4), /ep-invisible.webp (3).
+- Top referrers: vazio (79), o próprio site (30), www (6), http www/apex (5+5+1). Nenhum referral externo (Facebook/YouTube/Spotify) hoje.
+- Health-check ao vivo e links externos não verificados (domínio não resolve/bloqueado na rede da sessão); nos logs do Netlify / , /robots.txt, /logo.png e ep-invisible.webp responderam sem erro. Assets locais referenciados em index.html existem todos no repo. Nenhum link morto detectado.
+
 ## 2026-12-04
 - Total: 161 requests nas últimas 24h (vs 122 ontem).
 - Por categoria: browser 57, other 38, crawler 28, tooling 18, page-preview 14, ai-agent 6.
