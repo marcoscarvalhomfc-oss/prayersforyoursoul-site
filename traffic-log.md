@@ -1,5 +1,13 @@
 # PFYS — Traffic log (Netlify, janela de 24h)
 
+## 2026-12-08
+- Total: 84 requests nas últimas 24h (vs 284 ontem; queda, scanners sumiram).
+- Por categoria: browser 46, crawler 21, other 8, tooling 5, ai-agent 3, page-preview 1.
+- Status: 200 = 49, 301 = 22, 404 = 12, 206 = 1. Sem 5xx; 404s = /xmlrpc.php (8) e outros scanners menores.
+- Top URLs: https:// / (20), /robots.txt (13), /xmlrpc.php (8), /sitemap.xml (7), http:// / (6), www / (5+4), /logo.png (3).
+- Top referrers: vazio (48), o próprio site (18), http(s) apex/www (5+4+4+2+1), m.facebook.com (2).
+- Health-check ao vivo e links externos não verificados (curl retorna 000, rede da sessão não alcança os hosts); assets locais (ep-*.webp, logo.png, hero-hands.webp) existem no repo. Nenhum link morto detectado.
+
 ## 2026-12-07
 - Total: 284 requests nas últimas 24h (vs 128 ontem; alta).
 - Por categoria: tooling 169, other 48, browser 31, crawler 27, ai-agent 5, page-preview 4.
