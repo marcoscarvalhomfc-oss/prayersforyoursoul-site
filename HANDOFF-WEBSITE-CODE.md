@@ -32,6 +32,7 @@ Este arquivo documenta a rotina de manutenção e melhoria contínua do site do 
 
 ## Histórico desta sessão
 
+- 2026-12-09: 93 requests/24h (84 ontem), 8×404 só de scanners, sem 5xx. Health-check ao vivo bloqueado pela rede da sessão. Sem correções nem sugestões.
 - 2026-11-18: localizado o projeto Netlify + repo GitHub (não havia cópia local no PC antes); clonado para `C:\Users\marco\Documents\prayersforyoursoul-site`; git configurado; este handoff criado como primeiro commit de teste do fluxo de push.
 - 2026-11-18: atualizada a seção "Recent episodes" (estava com episódios de julho) com os 6 mais recentes, dados reais via Spotify.
 - 2026-11-19: adicionado SEO básico (Open Graph/Twitter cards, canonical, robots.txt, sitemap.xml, link de YouTube no footer — canal não estava linkado no site). Primeira leitura de tráfego via Netlify logs: tráfego real quase zero ainda (maioria é bot/scanner de WordPress e requisições sem referrer; nenhum referral vindo de YouTube/Spotify/redes sociais foi detectado). Donation/doações: investigado, aguardando decisão do Marcos sobre plataforma (ver seção abaixo quando criada).

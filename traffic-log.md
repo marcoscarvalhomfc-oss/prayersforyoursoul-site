@@ -1,5 +1,13 @@
 # PFYS — Traffic log (Netlify, janela de 24h)
 
+## 2026-12-09
+- Total: 93 requests nas últimas 24h (vs 84 ontem; leve alta).
+- Por categoria: browser 40, crawler 18, other 11, page-preview 11, tooling 10, ai-agent 3.
+- Status: 200 = 42, 301 = 38, 404 = 8, 206 = 5. Sem 5xx; 404s = /xmlrpc.php (5), /ads.txt (1) e scanners menores.
+- Top URLs: https:// / (22), /robots.txt (15), www / (9), http:// / (9), http://www / (7), /xmlrpc.php (5), www /robots.txt (4).
+- Top referrers: vazio (57), o próprio site (12+7), http apex/www (5+5+1), /ads.txt (1).
+- Health-check ao vivo e links externos NÃO verificados (curl/WebFetch sem acesso de rede aos hosts; prayersforyoursoul.com precisa estar liberado na rede da sessão). Assets locais referenciados existem no repo. Nenhum link morto detectado.
+
 ## 2026-12-08
 - Total: 84 requests nas últimas 24h (vs 284 ontem; queda, scanners sumiram).
 - Por categoria: browser 46, crawler 21, other 8, tooling 5, ai-agent 3, page-preview 1.
