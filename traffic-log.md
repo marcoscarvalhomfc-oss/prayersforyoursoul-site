@@ -1,5 +1,14 @@
 # PFYS — Traffic log (Netlify, janela de 24h)
 
+## 2026-12-12
+- Total: 93 requests nas últimas 24h (vs 398 ontem; scanners de /.env sumiram).
+- Por categoria: browser 57, crawler 12, ai-agent 11, other 11, tooling 1, page-preview 1.
+- Status: 200 = 52, 301 = 23, 404 = 10, 304 = 7, 206 = 1. Sem 5xx.
+- 404s: /xmlrpc.php (5) e scanners menores.
+- Top URLs: https:// / (24), /logo.png (10), /robots.txt (9), www / (8), http:// / (8), http://www / (7), /xmlrpc.php (5), /sitemap.xml (3), /hero-hands.webp (2), /ep-scattered.webp (2).
+- Top referrers: vazio (47), o próprio site (29), http apex (6+1), http www (5), https www (5). Sem referrals externos.
+- Health-check ao vivo e links externos NÃO verificados (proxy da sessão bloqueia prayersforyoursoul.com, Spotify, etc. com 403). Assets locais referenciados existem no repo. Nenhum link morto detectado.
+
 ## 2026-12-11
 - Total: 398 requests nas últimas 24h (vs 134 ontem; alta de ~3x).
 - Por categoria: browser 338, crawler 35, other 11, ai-agent 6, page-preview 5, tooling 3.
